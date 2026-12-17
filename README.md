@@ -14,6 +14,7 @@
   cohort summary (Table 1).
 - `02_p53_analysis.ipynb`: expression landscape across cancer types, the two
   statistical comparisons, the figure, and the assembled answer.
+- `03_extension.ipynb`: Option C - determining whether tp53 holds in other tissues.
 
 ### Question
 Does the expression of CCNB1 respond to loss of p53 function in human
@@ -37,7 +38,7 @@ Both comparisons use a two-sided Mann-Whitney U test on log2(TPM + 0.001).
 The tests show an association between CCNB1 expression and TP53 status;
 they do not show that p53 acts on CCNB1 directly.
 
-### Notes for markers
+### Notes for markers (in all three Notebooks)
 - In each function cell, the `# TODO - your turn` comment from the template
   is left in place to mark where my own work begins. The code beneath it in this cell is
   my own.

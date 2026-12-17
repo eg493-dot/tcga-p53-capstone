@@ -7,7 +7,7 @@
 1. Open the notebooks in Google Colab (or locally in VS Code).
 2. Set `STUDENT_ID` in the setup cell to your assigned Sussex username.
 3. Run each notebook from the top (Runtime → Restart and run all):
-   `01_cohort_table`, then `02_p53_analysis`. The two notebooks use separate data files and can be run independently.
+   `01_cohort_table`, then `02_p53_analysis`. The two notebooks use separate data files and can be run independently. Then run `03_extension` in order to view the full project extension.
 
 ### Notebooks
 - `01_cohort_table.ipynb`: cleans the patient phenotype table and builds the
